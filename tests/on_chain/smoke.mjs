@@ -176,7 +176,8 @@ const call = async (id, who, fn, args = [], opt = {}) => {
       const want = contractDelta(fn, value, j, r.exec);
       let after = await balance(acct[who].address);
       let charged = want - (after - BigInt(rec.before));
-      if (charged < 0n || charged > BigInt(rec.fee_quote)) { await sleep(8000); after = await balance(acct[who].address); charged = want - (after - BigInt(rec.before)); }
+      // an emitted transfer can land some seconds after the receipt: read again until the balance fits
+      for (let k = 0; k < 8 && (charged < 0n || charged > BigInt(rec.fee_quote)); k++) { await sleep(8000); after = await balance(acct[who].address); charged = want - (after - BigInt(rec.before)); }
       rec.tries.push({ tx: r.tx, status: r.status, result: r.result, exec: r.exec, votes: r.votes, applied: r.applied, msg: r.msg, moved: String(want), fee: String(charged), fee_quote: rec.fee_quote, at: stamp() });
       rec.pending = null; save();
       console.log(`      [${stamp()}] ${who.toUpperCase()} ${fn}(${args.map((x) => String(x).slice(-32)).join(", ")})${value ? " +" + gen(value) + " GEN" : ""}  ${r.tx}  ${r.status} ${r.exec}  ${tally(r.votes)}  fee ${gen(charged)}`);

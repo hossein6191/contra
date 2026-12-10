@@ -38,6 +38,19 @@ pip install -r requirements-dev.txt && pytest tests/ -q          # offline, scri
 npm ci && node tests/on_chain/smoke.mjs                          # against Studio, throwaway accounts
 ```
 
+
+### The on-chain run
+
+One run of `tests/on_chain/smoke.mjs` on Studio (chain 61999), contract
+`0xC2d1999335F7f441293dFcDf46E5226c5081F773`: 43 checks, 0 failed
+([run-checks.txt](tests/on_chain/run-checks.txt), every transaction in
+[run-record.json](tests/on_chain/run-record.json)). T1, written to be
+ambiguous, read `BB` and went to the tenant against the drafter; T2, written
+to favour the drafter's reading, read `BN`; T3 was never answered and the
+tenant won by default with no model asked. The deployed code is byte for byte
+`contracts/contra.py`, and the contract held exactly what it owed before the
+withdrawals.
+
 ## Limits
 
 - The rule decides an ambiguity, not what the parties meant.

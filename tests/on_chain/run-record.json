@@ -1,0 +1,821 @@
+{
+ "steps": {
+  "deploy": {
+   "id": "deploy",
+   "who": "landlord",
+   "fn": "deploy contra.py",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x50c70ca73bcf19f69f303395d2fd9f25c28a3aaefa5f15fd5a02443a92412a1b",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "",
+     "moved": "0",
+     "fee": "78959000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:19:53"
+    }
+   ],
+   "before": "1000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "address": "0xC2d1999335F7f441293dFcDf46E5226c5081F773",
+   "done": true
+  },
+  "deposit_landlord": {
+   "id": "deposit_landlord",
+   "who": "landlord",
+   "fn": "deposit",
+   "args": [],
+   "value": "700000000000000000",
+   "tries": [
+    {
+     "tx": "0xfe83594a5adf00e82d324cfabce740a437bdef03691b92e2cd600304dace8f71",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x15e041f0f4363d396ac5ab1a739a10df72aa4492\", \"added\": \"700000000000000000\", \"credit\": \"700000000000000000\"}",
+     "moved": "-700000000000000000",
+     "fee": "78630000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:20:30"
+    }
+   ],
+   "before": "999921040999999177",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "deposit_tenant": {
+   "id": "deposit_tenant",
+   "who": "tenant",
+   "fn": "deposit",
+   "args": [],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x77eb50697322543b68f55cae838e0958ed26a363420d13a3ad749bbeae5e1abb",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0xbc23e0e6b8593236f5521f3fe1f418810ac842a8\", \"added\": \"200000000000000000\", \"credit\": \"200000000000000000\"}",
+     "moved": "-200000000000000000",
+     "fee": "78630000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:21:11"
+    }
+   ],
+   "before": "1000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "register_T1": {
+   "id": "register_T1",
+   "who": "landlord",
+   "fn": "register",
+   "args": [
+    "The tenant may end this lease early with one month's notice, and the deposit will be returned after the final inspection.",
+    "0xbc23E0e6B8593236f5521f3Fe1f418810ac842A8",
+    "200000000000000000",
+    "600"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x65a4a0bc415753aacb368ee696390fc9f3107e6a4746e1d5fff3db544c517d64",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"term\": \"T1\", \"amount\": \"200000000000000000\", \"bond\": \"20000000000000000\", \"credit\": \"500000000000000000\"}",
+     "moved": "0",
+     "fee": "78636500000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:21:54"
+    }
+   ],
+   "before": "299842410999998354",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "register_T2": {
+   "id": "register_T2",
+   "who": "landlord",
+   "fn": "register",
+   "args": [
+    "Either party may end this lease with one month's written notice delivered to the other party's address.",
+    "0xbc23E0e6B8593236f5521f3Fe1f418810ac842A8",
+    "200000000000000000",
+    "600"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x8fc0a1cad0c75012ce9ecfe40281883f37553d63b95bf061dbd59600656ed71d",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"term\": \"T2\", \"amount\": \"200000000000000000\", \"bond\": \"20000000000000000\", \"credit\": \"300000000000000000\"}",
+     "moved": "0",
+     "fee": "78635750000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:22:35"
+    }
+   ],
+   "before": "299763774499997531",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "register_T3": {
+   "id": "register_T3",
+   "who": "landlord",
+   "fn": "register",
+   "args": [
+    "The landlord will repaint the flat before the tenant moves in, at the landlord's own cost.",
+    "0xbc23E0e6B8593236f5521f3Fe1f418810ac842A8",
+    "200000000000000000",
+    "600"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x1b975054b0eb540521082bd78901a6990355db80e952bdac1cf1979603056172",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 5,
+      "disagree": 0,
+      "idle": 0
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"term\": \"T3\", \"amount\": \"200000000000000000\", \"bond\": \"20000000000000000\", \"credit\": \"100000000000000000\"}",
+     "moved": "0",
+     "fee": "78636250001294",
+     "fee_quote": "100000000000010352",
+     "at": "12:23:17"
+    }
+   ],
+   "before": "299685138749996708",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "strangerDisputes": {
+   "id": "strangerDisputes",
+   "who": "stranger",
+   "fn": "dispute",
+   "args": [
+    "T1",
+    "The deposit is returned after the final inspection whatever it finds, since the clause names no condition."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xb5bcc85c9a281d9e48f049afaeb0ef19d0aec1f1cdeec14433ed057af772de22",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] only the drafter or the other party of T1 disputes it",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:23:57"
+    }
+   ],
+   "before": "1000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "dispute_T1": {
+   "id": "dispute_T1",
+   "who": "tenant",
+   "fn": "dispute",
+   "args": [
+    "T1",
+    "The deposit is returned after the final inspection whatever it finds, since the clause names no condition."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x8c6ff264939841566a449577f29211e9dcc4db366659b4286fc48c0cd1a0350e",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"dispute\": \"X1\", \"term\": \"T1\", \"opener\": \"other\", \"bond\": \"20000000000000000\", \"answer_end\": 1796906040}",
+     "moved": "0",
+     "fee": "78636000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:24:36"
+    }
+   ],
+   "before": "799921369999999177",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "answer_T1": {
+   "id": "answer_T1",
+   "who": "landlord",
+   "fn": "answer",
+   "args": [
+    "X1",
+    "The deposit is returned only after a final inspection that finds no damage beyond normal wear."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xbc817e06e54f2ed3388e4a90af4429fd10a1e3fd95685c7d6d77e397f1018459",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 2,
+      "idle": 0
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"dispute\": \"X1\", \"term\": \"T1\", \"mask\": \"BB\", \"outcome\": \"contra\", \"state\": \"pending\", \"appeal_end\": 1796906078, \"may_appeal\": \"the drafter\", \"why\": \"in both orders the clause bears both readings: it is ambiguous, and an ambiguity is read against the party who wrote it\"}",
+     "moved": "0",
+     "fee": "314871500003117",
+     "fee_quote": "100000000000010352",
+     "at": "12:26:34"
+    }
+   ],
+   "before": "299606502499995414",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "settle1early": {
+   "id": "settle1early",
+   "who": "tenant",
+   "fn": "settle",
+   "args": [
+    "X1"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xe35a7d54a740bac07d586aa7b58a71aaf2b0ce9e13fb2fbb93554c1b66f63214",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] X1 may be appealed for another 482 seconds; until then only the drafter may settle it, which waives that appeal",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:27:15"
+    }
+   ],
+   "before": "799842733999998354",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "settle1": {
+   "id": "settle1",
+   "who": "landlord",
+   "fn": "settle",
+   "args": [
+    "X1"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x0170490fcd63fa111566991bde41c8fae9d2eff6dbcbff73e97fb5488e001cd2",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"dispute\": \"X1\", \"final\": \"contra\", \"winner\": \"other\", \"settled_by\": \"waived\"}",
+     "moved": "0",
+     "fee": "78631500001058",
+     "fee_quote": "100000000000010352",
+     "at": "12:27:51"
+    }
+   ],
+   "before": "299291630999992297",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "dispute_T2": {
+   "id": "dispute_T2",
+   "who": "tenant",
+   "fn": "dispute",
+   "args": [
+    "T2",
+    "The landlord must pay the tenant double the deposit as a penalty whenever the lease ends early."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x7e1ffa761ea744ec50f6d86932273e66703a3d94ccb0578bc417a39c722720f8",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"dispute\": \"X2\", \"term\": \"T2\", \"opener\": \"other\", \"bond\": \"20000000000000000\", \"answer_end\": 1796906273}",
+     "moved": "0",
+     "fee": "78635500001058",
+     "fee_quote": "100000000000010352",
+     "at": "12:28:32"
+    }
+   ],
+   "before": "799764105999997531",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "answer_T2": {
+   "id": "answer_T2",
+   "who": "landlord",
+   "fn": "answer",
+   "args": [
+    "X2",
+    "Either side can end the lease by giving one month's written notice; nothing is owed for doing so."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x54107c042bfc897f04b249c8217d8bf5d86f41c54a3c7e146b891fcaa2b1dde2",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"dispute\": \"X2\", \"term\": \"T2\", \"mask\": \"BN\", \"outcome\": \"drafter\", \"state\": \"pending\", \"appeal_end\": 1796906314, \"may_appeal\": \"the other party\", \"why\": \"in both orders the clause bears the drafter's reading and not the other party's\"}",
+     "moved": "0",
+     "fee": "78676000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:29:25"
+    }
+   ],
+   "before": "299212999499991239",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "settle2": {
+   "id": "settle2",
+   "who": "tenant",
+   "fn": "settle",
+   "args": [
+    "X2"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xaa442d262570c1d6909fc19583355b62340fbe23d8217ee1fca43d2bd159ccc5",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"dispute\": \"X2\", \"final\": \"drafter\", \"winner\": \"drafter\", \"settled_by\": \"waived\"}",
+     "moved": "0",
+     "fee": "78631250000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:30:03"
+    }
+   ],
+   "before": "799685470499996473",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "dispute_T3": {
+   "id": "dispute_T3",
+   "who": "tenant",
+   "fn": "dispute",
+   "args": [
+    "T3",
+    "The repainting must be finished before the tenant's move-in date, not some time afterwards."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x830c3e5e7df5ab9cf15727e6227d0ab842e41b26394f353350a6f644af0062a9",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"dispute\": \"X3\", \"term\": \"T3\", \"opener\": \"other\", \"bond\": \"20000000000000000\", \"answer_end\": 1796906405}",
+     "moved": "0",
+     "fee": "78636000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:30:43"
+    }
+   ],
+   "before": "799606839249995650",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "default3early": {
+   "id": "default3early",
+   "who": "stranger",
+   "fn": "default",
+   "args": [
+    "X3"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xb18f9e2f577bafa108b8dc31f5b3f6ed74b52ecac556317042521e12eb562536",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] X3 may be answered for another 560 seconds",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:31:23"
+    }
+   ],
+   "before": "999921371999999177",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "default3": {
+   "id": "default3",
+   "who": "stranger",
+   "fn": "default",
+   "args": [
+    "X3"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x8782996360a91c06efb12396bf7bd5b717e91d30de113fb8a96aa5545b705603",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"dispute\": \"X3\", \"term\": \"T3\", \"final\": \"other\", \"winner\": \"other\", \"why\": \"the other side did not answer within the response window: the opener's reading stands\"}",
+     "moved": "0",
+     "fee": "78631750000823",
+     "fee_quote": "100000000000010352",
+     "at": "21:00:47"
+    }
+   ],
+   "before": "999842743999998354",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "withdraw_landlord": {
+   "id": "withdraw_landlord",
+   "who": "landlord",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x4a906718de687889b55b432eb0e097791ccd41307b05e947714279697513b436",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x15e041f0f4363d396ac5ab1a739a10df72aa4492\", \"withdrawn\": \"300000000000000000\", \"credit\": \"0\"}",
+     "moved": "300000000000000000",
+     "fee": "126305500000823",
+     "fee_quote": "100000000000010352",
+     "at": "21:01:32"
+    }
+   ],
+   "before": "299134323499990416",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_tenant": {
+   "id": "withdraw_tenant",
+   "who": "tenant",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xc489309f20f4f8f6c32132d9cb56064b6ad581f081b318f819fffe3b17e28da7",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0xbc23e0e6b8593236f5521f3fe1f418810ac842a8\", \"withdrawn\": \"600000000000000000\", \"credit\": \"0\"}",
+     "moved": "600000000000000000",
+     "fee": "126305500000823",
+     "fee_quote": "100000000000010352",
+     "at": "21:02:13"
+    }
+   ],
+   "before": "799528203249994827",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  }
+ },
+ "views": {
+  "termT1": {
+   "fn": "term",
+   "args": [
+    "T1"
+   ],
+   "at": "21:00:47",
+   "out": {
+    "term": "T1",
+    "drafter": "0x15e041f0f4363d396ac5ab1a739a10df72aa4492",
+    "other": "0xbc23e0e6b8593236f5521f3fe1f418810ac842a8",
+    "clause": "The tenant may end this lease early with one month's notice, and the deposit will be returned after the final inspection.",
+    "amount": "200000000000000000",
+    "bond": "20000000000000000",
+    "response_seconds": 600,
+    "disputes": 1,
+    "status": "done",
+    "winner": "other",
+    "dispute": ""
+   }
+  },
+  "rules": {
+   "fn": "rules",
+   "args": [],
+   "at": "21:00:48",
+   "out": {
+    "value": "{\"mask\": \"<drafter's reading><other party's reading>\"}",
+    "question": "Does the CLAUSE's wording reasonably bear this reading? Answer bears, does_not_bear or unclear, for each reading.",
+    "meaning": "bears means an ordinary careful reader could take the clause's words to mean this, even if another meaning is also possible. does_not_bear means the words cannot fairly be read this way. unclear means the blocks do not let you decide. Both readings may bear, or neither.",
+    "neutral": "You are not told which party wrote the clause or which reading is whose, and neither matters to this question. The numbering of the readings carries no meaning.",
+    "askings": [
+     "1: CLAUSE, READING_1 = the drafter's, READING_2 = the other party's",
+     "2: CLAUSE, READING_1 = the other party's, READING_2 = the drafter's; mapped back"
+    ],
+    "mask": {
+     "B": "bears in both askings",
+     "N": "does_not_bear in both",
+     "U": "anything else"
+    },
+    "outcomes": {
+     "BN": "drafter: the sum back to the drafter",
+     "NB": "other: the sum to the other party",
+     "BB": "contra: ambiguous, read against the drafter: the sum to the other party",
+     "NN": "neither: nothing moves, bonds back, the clause may be disputed again",
+     "else": "unclear: nothing moves, bonds back, the clause may be disputed again",
+     "default": "the other side did not answer in time: the opener's side wins"
+    },
+    "compared": "the whole mask by exact equality; every validator makes both askings itself inside one consensus block, disagrees if its own rerun raises, agrees with a failed leader only to fail the same way, and never with a model failure",
+    "not_asked": "the model reads the clause, the two readings and an appellant's reason, nothing else: not who drafted, not which reading is whose, no address, no amount",
+    "money": {
+     "register": "the sum held from the drafter's credit",
+     "dispute / answer": "each side holds a bond of a tenth of the sum",
+     "a win": "the sum to the winner, both bonds to the winner",
+     "neither / unclear": "the bonds back to each side; the sum stays held",
+     "appeal": "the loser stakes its bond again; overturned: back, upheld: to the winner",
+     "concede": "the sum to the other side, no ruling"
+    },
+    "who": {
+     "register": "anyone; the sender is the drafter",
+     "dispute": "either party, one at a time",
+     "answer": "the side that did not open, within the response window",
+     "default": "anyone, once the response window has closed unanswered",
+     "appeal": "the loser, once, within 600 seconds",
+     "settle": "anyone after the window; before it the loser",
+     "concede": "either party"
+    },
+    "sizes": {
+     "sum_atto": [
+      "10000000000000000",
+      "100000000000000000000"
+     ],
+     "bond": "sum // 10",
+     "response_seconds": [
+      600,
+      2592000
+     ],
+     "clause": [
+      20,
+      800
+     ],
+     "reading": [
+      20,
+      300
+     ],
+     "reason": [
+      10,
+      300
+     ],
+     "disputes_per_clause": 3,
+     "appeal_window_seconds": 600
+    },
+    "limits": [
+     "the rule is contra proferentem alone: it decides an ambiguity, not what the parties meant",
+     "the drafter is whoever registered the clause; a clause both wrote together does not belong here",
+     "a party who words its reading to be broad can make both bear; the other side answers with its own reading, and an appeal reads them again"
+    ],
+    "untrusted": "the clause, readings and reason are one line with no control or direction characters; they are fenced (angle brackets and look-alikes become round brackets) between delimiter lines tagged with the start of the sha256 of their own fenced text"
+   }
+  }
+ },
+ "order": [
+  "deploy",
+  "deposit_landlord",
+  "deposit_tenant",
+  "register_T1",
+  "register_T2",
+  "register_T3",
+  "strangerDisputes",
+  "dispute_T1",
+  "answer_T1",
+  "settle1early",
+  "settle1",
+  "dispute_T2",
+  "answer_T2",
+  "settle2",
+  "dispute_T3",
+  "default3early",
+  "default3",
+  "withdraw_landlord",
+  "withdraw_tenant"
+ ],
+ "ids": {
+  "T1": "T1",
+  "T2": "T2",
+  "T3": "T3",
+  "XT1": "X1",
+  "X1end": 1796906078,
+  "XT2": "X2",
+  "XT3": "X3",
+  "X3end": 1796906405
+ },
+ "source_sha256": "f1b0012aba77a8c9fb90544b068f6ef84724bbb5d165ca25d4f4016023be2440",
+ "accounts": {
+  "landlord": "0x15E041f0f4363d396ac5aB1A739A10DF72aa4492",
+  "tenant": "0xbc23E0e6B8593236f5521f3Fe1f418810ac842A8",
+  "stranger": "0x0d2cDEA050AecAB6C99E0341324878D94e2018A4"
+ },
+ "funded": {
+  "landlord": "1000000000000000000",
+  "tenant": "1000000000000000000",
+  "stranger": "1000000000000000000"
+ },
+ "start": {
+  "landlord": "1000000000000000000",
+  "tenant": "1000000000000000000",
+  "stranger": "1000000000000000000"
+ },
+ "started": "2026-12-10T12:19:11.291Z",
+ "contract": "0xC2d1999335F7f441293dFcDf46E5226c5081F773",
+ "credit": {
+  "landlord": "300000000000000000",
+  "tenant": "600000000000000000",
+  "stranger": "0"
+ },
+ "code": {
+  "address": "0xC2d1999335F7f441293dFcDf46E5226c5081F773",
+  "bytes": 41922,
+  "sha256": "f1b0012aba77a8c9fb90544b068f6ef84724bbb5d165ca25d4f4016023be2440",
+  "identical": true
+ },
+ "end": {
+  "landlord": "599008017999989593",
+  "tenant": "1399401897749994004",
+  "stranger": "999764112249997531"
+ },
+ "ended": "2026-12-10T21:02:15.579Z",
+ "money": {
+  "landlord": {
+   "moved": "-400000000000000000",
+   "want": "-400000000000000000",
+   "fees": "991982000010407",
+   "net": "-400991982000010407"
+  },
+  "tenant": {
+   "moved": "400000000000000000",
+   "want": "400000000000000000",
+   "fees": "598102250005996",
+   "net": "399401897749994004"
+  },
+  "stranger": {
+   "moved": "0",
+   "want": "0",
+   "fees": "235887750002469",
+   "net": "-235887750002469"
+  }
+ },
+ "checks": {
+  "pass": 26,
+  "fail": 0
+ }
+}
