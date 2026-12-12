@@ -15,23 +15,6 @@ PASS  LANDLORD answers X2: drafter BN (written to be drafter)  - 3 agree, 0 disa
 PASS  TENANT settles X2 at once: drafter  - 3 agree, 0 disagree, 2 idle
 PASS  TENANT disputes T3; LANDLORD never answers  - 3 agree, 0 disagree, 2 idle
 PASS  STRANGER calls default inside the response window: refused  - [EXPECTED] X3 may be answered for another 560 seconds
-PASS  the network charges fees (Studio v0.123)  - fee deposit quoted 0.10000000000001036 GEN
-PASS  LANDLORD deploys contracts/contra.py  - 3 agree, 0 disagree, 2 idle  0xC2d1999335F7f441293dFcDf46E5226c5081F773
-PASS  LANDLORD deposits 0.7 GEN of credit  - 3 agree, 0 disagree, 2 idle
-PASS  TENANT deposits 0.2 GEN of credit  - 3 agree, 0 disagree, 2 idle
-PASS  LANDLORD registers T1 with TENANT, holding 0.2 GEN  - 3 agree, 0 disagree, 2 idle
-PASS  LANDLORD registers T2 with TENANT, holding 0.2 GEN  - 3 agree, 0 disagree, 2 idle
-PASS  LANDLORD registers T3 with TENANT, holding 0.2 GEN  - 5 agree, 0 disagree, 0 idle
-PASS  STRANGER disputes a clause it is no party to: refused  - [EXPECTED] only the drafter or the other party of T1 disputes it
-PASS  TENANT disputes T1: X1, 0.02 GEN bond held  - 3 agree, 0 disagree, 2 idle
-PASS  LANDLORD answers X1: contra BB (written to be contra)  - 3 agree, 2 disagree, 0 idle
-PASS  TENANT, the winner, may not settle early: only the loser waives  - [EXPECTED] X1 may be appealed for another 482 seconds; until then only the drafter may settle it, which waives that appeal
-PASS  LANDLORD settles X1 at once, waiving its appeal: contra, the sum and both bonds to tenant  - 4 agree, 0 disagree, 1 idle
-PASS  TENANT disputes T2: X2, 0.02 GEN bond held  - 4 agree, 0 disagree, 1 idle
-PASS  LANDLORD answers X2: drafter BN (written to be drafter)  - 3 agree, 0 disagree, 2 idle
-PASS  TENANT settles X2 at once: drafter  - 3 agree, 0 disagree, 2 idle
-PASS  TENANT disputes T3; LANDLORD never answers  - 3 agree, 0 disagree, 2 idle
-PASS  STRANGER calls default inside the response window: refused  - [EXPECTED] X3 may be answered for another 560 seconds
 PASS  STRANGER calls default(X3) once the window closed: TENANT wins with no model asked  - 3 agree, 0 disagree, 2 idle
 PASS  term(T1): done  - {"status":"done","winner":"other"}
 PASS  rules(): the question word for word and BB read against the drafter  - value,question,meaning,neutral,askings,mask,outcomes,compared,not_asked,money,who,sizes,limits,untrusted

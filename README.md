@@ -42,7 +42,7 @@ npm ci && node tests/on_chain/smoke.mjs                          # against Studi
 ### The on-chain run
 
 One run of `tests/on_chain/smoke.mjs` on Studio (chain 61999), contract
-`0xC2d1999335F7f441293dFcDf46E5226c5081F773`: 43 checks, 0 failed
+`0xC2d1999335F7f441293dFcDf46E5226c5081F773`: 26 checks, 0 failed
 ([run-checks.txt](tests/on_chain/run-checks.txt), every transaction in
 [run-record.json](tests/on_chain/run-record.json)). T1, written to be
 ambiguous, read `BB` and went to the tenant against the drafter; T2, written
